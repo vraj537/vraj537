@@ -242,7 +242,7 @@ Challenges an idea from several viewpoints so founders can spot weak points earl
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vraj537&bg_color=0A0A0A&color=FDE68A&line=FBBF24&point=FFFBEB&area=true&area_color=FBBF24&hide_border=true&radius=10" width="97%" alt="Contribution Graph"/>
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=vraj537&bg_color=0A0A0A&color=FDE68A&line=FBBF24&point=FFFBEB&area=true&area_color=FBBF24&hide_border=true&radius=10" width="97%" alt="Contribution Graph"/> -->
 
 <br/><br/>
 
